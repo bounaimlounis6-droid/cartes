@@ -1,0 +1,21 @@
+cartes.json — remise à zéro des cartes
+======================================
+
+Ce fichier remplace celui de GitHub.
+- Toutes les cartes sont supprimées (0 carte).
+- Les paquets sont conservés : 902, 903 (RMN, UV-visible), 916 (Incertitude),
+  UE922 (Douleur, Infectiologie, Diabète, Stratégies de découverte).
+  Tu peux donc ré-ajouter tes cartes paquet par paquet, après chaque cours.
+
+Mise en ligne (depuis un ordinateur)
+1. Ouvre github.com/bounaimlounis6-droid/cartes/upload/main
+2. Glisse cartes.json
+3. En bas : « Commit changes »
+4. Attends 1 à 2 minutes, puis recharge https://bounaimlounis6-droid.github.io/cartes/
+
+À savoir
+- L'ancien cartes.json reste dans l'historique du dépôt sur GitHub
+  (onglet « History » du fichier) : tu peux revenir en arrière si tu changes d'avis.
+- La progression de révision des cartes supprimées est perdue.
+- Le dossier images/ n'est pas touché : les images restent sur GitHub,
+  prêtes à être réutilisées.

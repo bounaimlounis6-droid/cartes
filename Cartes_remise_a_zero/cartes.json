@@ -1,0 +1,68 @@
+{
+ "version": 1,
+ "updated": 1796203118193,
+ "decks": [
+  {
+   "id": "902",
+   "name": "902",
+   "created": 1790167392756
+  },
+  {
+   "id": "rmn",
+   "name": "RMN (UE 903)",
+   "created": 1790242800000
+  },
+  {
+   "id": "ue903",
+   "name": "903",
+   "created": 1790259480000
+  },
+  {
+   "id": "ue903-uv-visible",
+   "name": "Spectroscopie UV-visible",
+   "parent": "ue903",
+   "created": 1790259480001
+  },
+  {
+   "id": "ue916",
+   "name": "916",
+   "created": 1790682000000
+  },
+  {
+   "id": "ue916-incertitude",
+   "name": "Incertitude de mesure",
+   "parent": "ue916",
+   "created": 1790682000001
+  },
+  {
+   "id": "ue922",
+   "name": "UE922",
+   "created": 1790166542903
+  },
+  {
+   "id": "ue922-douleur",
+   "name": "Douleur : approches classiques et innovations",
+   "parent": "ue922",
+   "created": 1790166542904
+  },
+  {
+   "id": "ue922-infectiologie",
+   "name": "Infectiologie : nouvelles menaces et stratégies thérapeutiques",
+   "parent": "ue922",
+   "created": 1790759338436
+  },
+  {
+   "id": "ue922-diabete",
+   "name": "Diabète : de l'insuline aux nouvelles thérapies",
+   "parent": "ue922",
+   "created": 1790763901863
+  },
+  {
+   "id": "ue922-strategies",
+   "name": "Stratégies de découverte de molécules d'intérêt thérapeutique",
+   "parent": "ue922",
+   "created": 1790770000000
+  }
+ ],
+ "cards": []
+}
