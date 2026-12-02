@@ -1,0 +1,377 @@
+{
+ "version": 1,
+ "updated": 1796205521763,
+ "decks": [
+  {
+   "id": "902",
+   "name": "902",
+   "created": 1790167392756
+  },
+  {
+   "id": "rmn",
+   "name": "RMN (UE 903)",
+   "created": 1790242800000
+  },
+  {
+   "id": "ue903",
+   "name": "903",
+   "created": 1790259480000
+  },
+  {
+   "id": "ue903-uv-visible",
+   "name": "Spectroscopie UV-visible",
+   "parent": "ue903",
+   "created": 1790259480001
+  },
+  {
+   "id": "ue916",
+   "name": "916",
+   "created": 1790682000000
+  },
+  {
+   "id": "ue916-incertitude",
+   "name": "Incertitude de mesure",
+   "parent": "ue916",
+   "created": 1790682000001
+  },
+  {
+   "id": "ue922",
+   "name": "UE922",
+   "created": 1790166542903
+  },
+  {
+   "id": "ue922-douleur",
+   "name": "Douleur : approches classiques et innovations",
+   "parent": "ue922",
+   "created": 1790166542904
+  },
+  {
+   "id": "ue922-infectiologie",
+   "name": "Infectiologie : nouvelles menaces et stratégies thérapeutiques",
+   "parent": "ue922",
+   "created": 1790759338436
+  },
+  {
+   "id": "ue922-diabete",
+   "name": "Diabète : de l'insuline aux nouvelles thérapies",
+   "parent": "ue922",
+   "created": 1790763901863
+  },
+  {
+   "id": "ue922-strategies",
+   "name": "Stratégies de découverte de molécules d'intérêt thérapeutique",
+   "parent": "ue922",
+   "created": 1790770000000
+  }
+ ],
+ "cards": [
+  {
+   "id": "ue922-strat-001",
+   "deck": "ue922-strategies",
+   "front": "Qu'est-ce qu'un **hit** ?",
+   "back": "Molécule active dans un test fonctionnel in vitro pertinent, douée d'une certaine **sélectivité**, et pouvant mener à des structures **brevetables**.",
+   "created": 1796205521763
+  },
+  {
+   "id": "ue922-strat-002",
+   "deck": "ue922-strategies",
+   "front": "Qu'est-ce qu'un **lead** (tête de série) ?",
+   "back": "Molécule d'une série dont les **RSA sont établies**, avec un potentiel d'optimisation démontré et une physico-chimie + un profil ADME **satisfaisants** pour lancer l'optimisation.",
+   "created": 1796205521764
+  },
+  {
+   "id": "ue922-strat-003",
+   "deck": "ue922-strategies",
+   "front": "Qu'est-ce qu'un **candidat-médicament** ?",
+   "back": "Molécule « drug-like » bien caractérisée, aux propriétés **ADME/Tox acceptables**, qui respecte le cahier des charges (product profile) et peut entrer en développement.",
+   "created": 1796205521765
+  },
+  {
+   "id": "ue922-strat-004",
+   "deck": "ue922-strategies",
+   "front": "Où s'arrête la découverte et où commence le développement ?",
+   "back": "Hit et lead = **découverte**.\nLe **candidat-médicament** ouvre le **développement préclinique**.",
+   "created": 1796205521766
+  },
+  {
+   "id": "ue922-strat-005",
+   "deck": "ue922-strategies",
+   "front": "Que signifie **NCE** ?",
+   "back": "New Chemical Entity : molécule **sans précédent** parmi les produits médicamenteux réglementés et approuvés.",
+   "created": 1796205521767
+  },
+  {
+   "id": "ue922-strat-006",
+   "deck": "ue922-strategies",
+   "front": "Attrition : combien de composés pour **1** médicament ?",
+   "back": "**5 000 à 10 000** composés → **250** en préclinique → **5** en clinique → **1** médicament.",
+   "created": 1796205521768
+  },
+  {
+   "id": "ue922-strat-007",
+   "deck": "ue922-strategies",
+   "front": "Première cause d'arrêt en **phase III** ?",
+   "back": "Le **manque d'efficacité** (66 %), devant la **sécurité** (21 %).",
+   "created": 1796205521769
+  },
+  {
+   "id": "ue922-strat-008",
+   "deck": "ue922-strategies",
+   "front": "Les 4 paramètres **PK** essentiels pour le chimiste médicinal ?",
+   "back": "Demi-vie **t_{1/2}**, clairance **CL**, volume de distribution **V_{ss}**, biodisponibilité orale **F**.",
+   "created": 1796205521770
+  },
+  {
+   "id": "ue922-strat-009",
+   "deck": "ue922-strategies",
+   "front": "De quel triptyque dépend la biodisponibilité orale **F** ?",
+   "back": "**Solubilité / perméabilité / effet de premier passage**.",
+   "created": 1796205521771
+  },
+  {
+   "id": "ue922-strat-010",
+   "deck": "ue922-strategies",
+   "front": "Les 2 approches pour générer une tête de série ?",
+   "back": "1. **Criblage à haut débit (HTS)**\n2. **Conception rationnelle**, à partir de la structure 3D de la cible",
+   "created": 1796205521772
+  },
+  {
+   "id": "ue922-strat-011",
+   "deck": "ue922-strategies",
+   "front": "Entonnoir HTS : combien de composés à chaque étape ?",
+   "back": "Criblage ~**10 000** → hit-to-lead ~**100** → optimisation du lead ~**10**.",
+   "created": 1796205521773
+  },
+  {
+   "id": "ue922-strat-012",
+   "deck": "ue922-strategies",
+   "front": "Que fait-on pendant la phase **hit-to-lead** ?",
+   "back": "**RSA**, étude de **sélectivité**, efficacité **in vitro**, essais **physico-chimiques**.",
+   "created": 1796205521774
+  },
+  {
+   "id": "ue922-strat-013",
+   "deck": "ue922-strategies",
+   "front": "Que fait-on pendant l'**optimisation du lead** ?",
+   "back": "Efficacité **in vivo** et **ADME**.",
+   "created": 1796205521775
+  },
+  {
+   "id": "ue922-strat-014",
+   "deck": "ue922-strategies",
+   "front": "Qu'est-ce qu'une **RSA** (SAR) ?",
+   "back": "Relation structure-activité : on modifie la structure **pas à pas** et on mesure l'effet sur l'activité, pour savoir quels motifs sont **indispensables**.",
+   "created": 1796205521776
+  },
+  {
+   "id": "ue922-strat-015",
+   "deck": "ue922-strategies",
+   "front": "Qu'est-ce que l'effet **« Magic Chloro »** ?",
+   "back": "Le remplacement d'un **H par un Cl** peut augmenter l'activité de **plusieurs ordres de grandeur**.",
+   "created": 1796205521777
+  },
+  {
+   "id": "ue922-strat-016",
+   "deck": "ue922-strategies",
+   "front": "Par quelles interactions un **Cl** peut-il se lier à la cible ?",
+   "back": "**Liaison halogène** (trou σ δ+ du C–Cl vers un O=C), **liaison hydrogène** latérale (ceinture δ−), ou interaction **chlore–π**.",
+   "created": 1796205521778
+  },
+  {
+   "id": "ue922-strat-017",
+   "deck": "ue922-strategies",
+   "front": "**Rivaroxaban** : quelle interaction explique l'effet Magic Chloro, et quel gain ?",
+   "back": "Interaction **chlore–π** avec **Tyr228** (poche S1 du facteur Xa).\nIC_{50} : 20 000 nM → **90 nM** (×222).",
+   "created": 1796205521779
+  },
+  {
+   "id": "ue922-strat-018",
+   "deck": "ue922-strategies",
+   "front": "Différence entre **LogP** et **LogD** ?",
+   "back": "**LogP** : forme **neutre** seule.\n**LogD** : **toutes** les formes (neutre + ionisée) à un pH donné (7,4).\nPour une molécule ionisable, **LogD < LogP**.",
+   "created": 1796205521780
+  },
+  {
+   "id": "ue922-strat-019",
+   "deck": "ue922-strategies",
+   "front": "Quelles propriétés dépendent de la **lipophilie** ?",
+   "back": "Stabilité **métabolique**, **puissance**, **sélectivité**.",
+   "created": 1796205521781
+  },
+  {
+   "id": "ue922-strat-020",
+   "deck": "ue922-strategies",
+   "front": "Qu'est-ce que la **TPSA** et à quoi sert-elle ?",
+   "back": "Surface polaire topologique : somme des surfaces des atomes **N et O** (et de leurs H).\nElle prédit la **perméabilité** et le passage de la **BHE** : TPSA élevée = molécule polaire qui passe mal les membranes.",
+   "created": 1796205521782
+  },
+  {
+   "id": "ue922-strat-021",
+   "deck": "ue922-strategies",
+   "front": "Règle de 5 de **Lipinski** : les critères et le seuil de validation ?",
+   "back": "MW < **500** ; logP < **5** ; donneurs de liaison H < **5** ; accepteurs < **10**.\nIl faut respecter **au moins 4 critères sur 5**, sinon la molécule est éliminée.",
+   "created": 1796205521783
+  },
+  {
+   "id": "ue922-strat-022",
+   "deck": "ue922-strategies",
+   "front": "Quels critères **Veber** ajoute-t-il à Lipinski ?",
+   "back": "Liaisons à **libre rotation** < **10** ; **TPSA** < **140 Å^{2}**.",
+   "created": 1796205521784
+  },
+  {
+   "id": "ue922-strat-023",
+   "deck": "ue922-strategies",
+   "front": "Comment compte-t-on **donneurs** et **accepteurs** de liaison H ?",
+   "back": "Donneurs = somme des **OH et NH**.\nAccepteurs = somme de **tous les O et N**.",
+   "created": 1796205521785
+  },
+  {
+   "id": "ue922-strat-024",
+   "deck": "ue922-strategies",
+   "front": "Qu'est-ce que la **CL_{int}** ? Mieux qu'elle soit haute ou basse ?",
+   "back": "Clairance **intrinsèque** : capacité propre du foie à métaboliser la molécule, indépendamment du débit sanguin.\nMieux qu'elle soit **basse** : la molécule est **stable**, donc meilleure demi-vie et meilleure biodisponibilité.",
+   "created": 1796205521786
+  },
+  {
+   "id": "ue922-strat-025",
+   "deck": "ue922-strategies",
+   "front": "Conception rationnelle : les étapes du hit au lead ?",
+   "back": "Structure **X-ray** de la cible → **docking** (Glide + ZINC) → filtre ADME → achat/synthèse → essais → **hits µM**, puis **FEP** pour optimiser en **lead nM**.",
+   "created": 1796205521787
+  },
+  {
+   "id": "ue922-strat-026",
+   "deck": "ue922-strategies",
+   "front": "Les 4 grands types de **cibles** ?",
+   "back": "**Acides nucléiques**, **protéines**, **sucres**, **lipides**.",
+   "created": 1796205521788
+  },
+  {
+   "id": "ue922-strat-027",
+   "deck": "ue922-strategies",
+   "front": "Quelle famille de cibles est la plus nombreuse ?",
+   "back": "Les **enzymes** (~3 500), devant les **RCPG** (~2 000), les canaux ioniques (~1 000) et les récepteurs nucléaires (>150).",
+   "created": 1796205521789
+  },
+  {
+   "id": "ue922-strat-028",
+   "deck": "ue922-strategies",
+   "front": "**Pénicilline** : cible, et pourquoi si peu d'effets indésirables ?",
+   "back": "Cible : la **transpeptidase (PBP)**, qui réticule le peptidoglycane.\nLes cellules de mammifères **n'ont pas de paroi** : la cible n'existe pas chez l'Homme.",
+   "created": 1796205521790
+  },
+  {
+   "id": "ue922-strat-029",
+   "deck": "ue922-strategies",
+   "front": "**Sérendipité** vs **observation fortuite** ?",
+   "back": "**Sérendipité** : on cherchait quelque chose et on trouve **autre chose** (recherche active, résultat inattendu).\n**Observation fortuite** : on **remarque** un phénomène sans l'avoir cherché du tout.",
+   "created": 1796205521791
+  },
+  {
+   "id": "ue922-strat-030",
+   "deck": "ue922-strategies",
+   "front": "Découverte des **benzodiazépines** : qui, quand, comment ?",
+   "back": "**Leo Sternbach**, **1956** : une réaction **inattendue** (méthylamine + quinazoline N-oxyde) donne le **chlordiazépoxide**.",
+   "created": 1796205521792
+  },
+  {
+   "id": "ue922-strat-031",
+   "deck": "ue922-strategies",
+   "front": "Quelle observation a mené aux **AVK** ?",
+   "back": "La **maladie du mélilot gâté** : hémorragies du bétail nourri de mélilot moisi → **dicoumarol** (Karl Link, **1941**) → **warfarine**, d'abord utilisée comme **raticide**.",
+   "created": 1796205521793
+  },
+  {
+   "id": "ue922-strat-032",
+   "deck": "ue922-strategies",
+   "front": "Qu'est-ce qu'un **« me-too drug »** ? Exemple ?",
+   "back": "Médicament obtenu en **modifiant la structure** d'un concurrent pour **contourner son brevet** en gardant l'activité.\nLe **captopril** a donné ~15 me-too : **lisinopril**, **ramipril**.",
+   "created": 1796205521794
+  },
+  {
+   "id": "ue922-strat-033",
+   "deck": "ue922-strategies",
+   "front": "Un **effet secondaire devenu indication** ?",
+   "back": "Le **sulfanilamide** (antibactérien) avait un effet **diurétique** → **chlorothiazide**, et un effet **hypoglycémiant** → **tolbutamide**.",
+   "created": 1796205521795
+  },
+  {
+   "id": "ue922-strat-034",
+   "deck": "ue922-strategies",
+   "front": "Un **métabolite devenu médicament** ? Et l'intérêt ?",
+   "back": "**Diazépam** → **témazépam**, **oxazépam** : demi-vies plus **courtes**.\n**Hydroxyzine** → **cétirizine** : plus polaire, donc **moins sédative** (passe mal la BHE).",
+   "created": 1796205521796
+  },
+  {
+   "id": "ue922-strat-035",
+   "deck": "ue922-strategies",
+   "front": "**Lorlatinib** : carte d'identité ?",
+   "back": "Inhibiteur d'**ALK** de **3^{e} génération**, **oral**, **réversible**, **ATP-compétitif**, **macrocyclique**. Conçu à partir du **crizotinib**.",
+   "created": 1796205521797
+  },
+  {
+   "id": "ue922-strat-036",
+   "deck": "ue922-strategies",
+   "front": "Pourquoi **macrocycliser** le lead ?",
+   "back": "Pour **contraindre la conformation** : la molécule est piégée en conformation **active** → liaison plus **forte** et plus **sélective** (et parfois meilleure perméabilité).",
+   "created": 1796205521798
+  },
+  {
+   "id": "ue922-strat-037",
+   "deck": "ue922-strategies",
+   "front": "Pourquoi le lorlatinib agit-il sur les **métastases cérébrales** ?",
+   "back": "**Faible efflux P-gp** : ratio MDCK-MDR1 **45 → 1,5** → il n'est plus rejeté hors du cerveau, donc il **passe la BHE**.",
+   "created": 1796205521799
+  },
+  {
+   "id": "ue922-strat-038",
+   "deck": "ue922-strategies",
+   "front": "**EML4–ALK** : qu'est-ce que c'est et pourquoi est-ce oncogène ?",
+   "back": "Fusion du N-terminal d'**EML4** avec le domaine kinase d'**ALK** → kinase **activée en continu** → croissance tumorale.\nPrésente dans **3–5 %** des NSCLC.",
+   "created": 1796205521800
+  },
+  {
+   "id": "ue922-strat-039",
+   "deck": "ue922-strategies",
+   "front": "**Méthode** : comment traiter un tableau hit-to-lead à l'exam ?",
+   "back": "1. Repérer **ce qui varie** entre les composés\n2. **Classer chaque colonne** : cible / anti-cible / sécurité / physico-chimie\n3. **Éliminer** les défauts rédhibitoires\n4. **Choisir** parmi ce qui reste, et **justifier** colonne par colonne",
+   "created": 1796205521801
+  },
+  {
+   "id": "ue922-strat-040",
+   "deck": "ue922-strategies",
+   "front": "Comment juge-t-on la **sélectivité** dans un tableau ?",
+   "back": "Par le **rapport** anti-cible / cible, **jamais** par la valeur brute de l'anti-cible.\nUne molécule peu puissante sur l'anti-cible peut être **moins** sélective si elle est aussi peu puissante sur la cible.",
+   "created": 1796205521802
+  },
+  {
+   "id": "ue922-strat-041",
+   "deck": "ue922-strategies",
+   "front": "Puissance ou sécurité : qu'est-ce qui décide en premier ?",
+   "back": "La **sécurité**.\nUne molécule très puissante mais avec un défaut **rédhibitoire** (hERG, forte induction du CYP3A4, anti-cible touchée) est **éliminée d'office** : on ne la rattrape pas avec la puissance.",
+   "created": 1796205521803
+  },
+  {
+   "id": "ue922-strat-042",
+   "deck": "ue922-strategies",
+   "front": "Quel lien entre **pKa** et **induction du CYP3A4** ? Dans quel sens ?",
+   "back": "Le **pKa est la cause**, l'induction est l'effet.\nPlus l'amine est **basique** (pKa **élevé**), plus elle active **PXR**, donc plus l'induction du CYP3A4 est **forte**.\n→ Pour réduire l'induction, on **baisse le pKa**.",
+   "created": 1796205521804
+  },
+  {
+   "id": "ue922-strat-043",
+   "deck": "ue922-strategies",
+   "front": "**hERG** : qu'est-ce que c'est et pourquoi est-ce rédhibitoire ?",
+   "back": "Canal **potassique cardiaque** qui assure la repolarisation.\nSon blocage **allonge l'intervalle QT** → **torsades de pointes** → risque de mort subite. C'est un critère d'arrêt, pas un défaut à optimiser.",
+   "created": 1796205521805
+  },
+  {
+   "id": "ue922-strat-044",
+   "deck": "ue922-strategies",
+   "front": "Quelles **anti-cibles** faut-il connaître dans ce chapitre ?",
+   "back": "**KDR** (HTA, HTAP), **LCK** (immunosuppression), **JAK2**, et **hERG** (allongement du QT).",
+   "created": 1796205521806
+  }
+ ]
+}
